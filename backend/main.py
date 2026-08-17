@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 import os
 import pdfplumber
 
+from groq import Groq
 from database import SessionLocal, engine, Base
 from models import Resume, User
 from auth import hash_password, verify_password, create_access_token
@@ -20,6 +21,17 @@ from ai_service import (
 # App Init
 # -------------------------------
 app = FastAPI()
+
+# -----------------------------
+# GROQ CLIENT
+# -----------------------------
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+
+if not GROQ_API_KEY:
+    raise Exception("❌ GROQ_API_KEY missing in .env")
+
+client = Groq(api_key=GROQ_API_KEY)
+
 
 # -------------------------------
 # CORS

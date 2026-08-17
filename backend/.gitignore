@@ -1,1 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / Secrets
 .env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ML / AI generated files
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Generated files
+uploads/
+outputs/
+generated/
+temp/
+
+# Cache
+.cache/
+.cache_*
+
+# Database
+*.sqlite3
+*.db
+
+# Node.js (if frontend uses npm)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Vite / frontend build
+frontend/dist/
+frontend/.vite/
+
+# Streamlit
+.streamlit/secrets.toml
